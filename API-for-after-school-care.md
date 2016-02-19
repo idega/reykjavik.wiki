@@ -1,3 +1,3 @@
 | Nr. | HTTP method | URI | Explanation | Parameters | Example | Request (JSON) | Response (JSON) |
 |-----|-------------|-----|-------------|------------|---------|----------------|-----------------|
-| 1 | GET | /api/afterschoolcare/ | Information about after school care application | Header: `Authorization`; <br /> Query: `season`; <br /> Query: `childPersonalId` | https://rafraen.reykjavik.is./api/afterschoolcare/?season=2015-2016& childPersonalId=0123456789 | None | [JSON](https://raw.github.com/idega/reykjavik/master/resources/json-examples/response/nr-1-application.json) |
+| 1 | GET | /api/afterschoolcare/ | Information about after school care application | Header: `Authorization`; <br /> Query: `season`; <br /> Query: `childPersonalId` | https://rafraen.reykjavik.is/api/afterschoolcare/?season=2015-2016& childPersonalId=0123456789 | None | [JSON](https://raw.github.com/idega/reykjavik/master/resources/json-examples/response/nr-1-application.json) |
